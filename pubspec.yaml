@@ -1,0 +1,24 @@
+name: performance_system
+description: "Employee Performance Management System"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.5
+
+dependencies:
+  flutter:
+    sdk: flutter
+  provider: ^6.1.4
+  shared_preferences: ^2.2.2
+  intl: ^0.19.0
+  syncfusion_flutter_charts: ^28.1.38
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
